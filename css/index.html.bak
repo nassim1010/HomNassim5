@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الموقع الشخصي - نسيم عيسى عردوم</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="profile-header">
+                <!-- تم التعديل: استخدام div منفصل للصورة -->
+                <div class="profile-img-container">
+                    <img src="CBXFq2EUsAAM-AL.jpg" alt="نسيم عيسى علي عردوم" class="profile-img">
+                </div>
+                <h1>نسيم عيسى علي عردوم</h1>
+                <p class="profile-title">طالب علوم حاسوب - جامعة صنعاء</p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav>
+            <div class="nav-container">
+                <ul class="nav-list">
+                    <li><a href="#about">عنّي</a></li>
+                    <li><a href="#goals">أهدافي</a></li>
+                    <li><a href="#slider">معرض الصور</a></li>
+                    <li><a href="#hobbies">هواياتي</a></li>
+                    <li><a href="#contact">تواصل معي</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- About Section -->
+            <section id="about" class="section">
+                <h2 class="section-title">معلومات عني</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>مرحباً، أنا نسيم عيسى علي عردوم، طالب يمني في تخصص علوم الحاسوب بمستوى ثاني في جامعة صنعاء. أبلغ من العمر 22 عاماً وأسكن في العاصمة صنعاء.</p>
+                        <p>كطالب جامعي، أسعى لاكتساب المعرفة في مجال الحاسوب لتطوير مهاراتي ومساهمتي في تنمية وتطوير مجتمعي وبلدي.</p>
+                    </div>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="detail-label">الاسم الكامل:</span>
+                            <span>نسيم عيسى علي عردوم</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">العمر:</span>
+                            <span>22 سنة</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">التخصص:</span>
+                            <span>علوم حاسوب</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">المستوى:</span>
+                            <span>الثاني</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">الجامعة:</span>
+                            <span>جامعة صنعاء</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">البلد:</span>
+                            <span>اليمن</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">المدينة:</span>
+                            <span>صنعاء</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Goals Section -->
+            <section id="goals" class="section">
+                <h2 class="section-title">أهدافي وطموحاتي</h2>
+                <div class="goals-grid">
+                    <div class="goal-card">
+                        <div class="goal-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>إكمال الدراسة</h3>
+                        <p>إكمال دراستي في علوم الحاسوب والتميز فيها</p>
+                    </div>
+                    
+                    <div class="goal-card">
+                        <div class="goal-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>خدمة المجتمع</h3>
+                        <p>خدمة بلدي والنهوض به وتنميته في جميع المجالات</p>
+                    </div>
+                    
+                    <div class="goal-card">
+                        <div class="goal-icon">
+                            <i class="fas fa-ban"></i>
+                        </div>
+                        <h3>محاربة الفساد</h3>
+                        <p>مكافحة الفساد والمفسدين في المجتمع</p>
+                    </div>
+                    
+                    <div class="goal-card">
+                        <div class="goal-icon">
+                            <i class="fas fa-fist-raised"></i>
+                        </div>
+                        <h3>نصرة المظلومين</h3>
+                        <p>نصرة الحق والمظلومين في أي مكان</p>
+                    </div>
+                    
+                    <div class="goal-card">
+                        <div class="goal-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <h3>تحرير الأوطان</h3>
+                        <p>تحرير الأوطان العربية والإسلامية من الاحتلال</p>
+                    </div>
+                    
+                    <div class="goal-card">
+                        <div class="goal-icon">
+                            <i class="fas fa-unity"></i>
+                        </div>
+                        <h3>توحيد الأمة</h3>
+                        <p>السعي لتوحيد الأمة العربية والإسلامية</p>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section id="slider" class="section">
+                <h2 class="section-title">معرض الصور</h2>
+                <div class="image-slider">
+                    <div class="slider-container">
+                        <div class="slide">
+                            <img src="170070460.jpg" alt="صورة 1">
+                        
+                        </div>
+                        <div class="slide">
+                            <img src="gD90p.jpg" alt="صورة 2">
+                        </div>
+                        <div class="slide">
+                            <img src="ترامب-ونتن.png"  alt="صورة 3">
+                        </div>
+                    </div>
+                    <button class="slider-btn prev-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <button class="slider-btn next-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="slider-nav">
+                        <div class="slider-dot active" data-index="0"></div>
+                        <div class="slider-dot" data-index="1"></div>
+                        <div class="slider-dot" data-index="2"></div>
+                    </div>
+                </div>
+            </section>
+
+           
+            <section id="hobbies" class="section">
+                <h2 class="section-title">هواياتي واهتماماتي</h2>
+                <div class="hobbies-grid">
+                    <div class="hobby-card">
+                        <div class="hobby-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>القراءة</h3>
+                        <p>أحب القراءة في مختلف المجالات لاكتساب المعرفة وتطوير التفكير. أقرأ في الأدب والشعر ومختلف العلوم. وأؤمن بأن، القراءة هي بوابة المعرفة الحقيقية</p>
+                    </div>
+                    
+                    <div class="hobby-card">
+                        <div class="hobby-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>حب الوطن</h3>
+                        <p>العمل من أجل نهضة وتطور الوطن، والمشاركة في الاعمال التطوعية التي تخدم المجتمع . أسعى ليكون لي دور إيجابي في بناء وتطوير بلدي.</p>
+                    </div>
+
+                     <div class="hobby-card">
+                        <div class="hobby-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>برمجة الحاسوب</h3>
+                        <p>استمتع بتعلم لغات البرمجة المختلفة، أسعى لأكتساب مهارات تقنية متقدمة لتطوير حلول تكنلوجية تخدم المجتمع.</p>
+                    </div>
+
+         
+                </div>
+
+            </section>
+
+            
+            <section id="contact" class="section">
+                <h2 class="section-title">تواصل معي</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>معلومات التواصل</h3>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <p>777226121</p>
+                                <p>715894922</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <p>صنعاء، اليمن</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div>
+                                <p>جامعة صنعاء</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3>التواصل المباشر</h3>
+                        <p>يمكنك التواصل معي مباشرة عبر:</p>
+                        <div class="contact-buttons">
+                            <a href="https://wa.me/967777226121" class="contact-btn whatsapp-btn" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>واتساب</span>
+                            </a>
+                            
+                            <a href="https://t.me/username" class="contact-btn telegram-btn" target="_blank">
+                                <i class="fab fa-telegram"></i>
+                                <span>تيليجرام</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+       
+        <footer>
+            <p>الموقع الشخصي / نسيم عيسى علي عردوم</p>
+            <p>طالب علوم حاسوب - جامعة صنعاء</p>
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <i class="whatsapp"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            <p>جميع الحقوق محفوظة © 2023</p>
+        </footer>
+    </div>
+
+    <script>
+        // JavaScript for image slider - تم التصليح
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.slider-dot');
+        const totalSlides = slides.length;
+        const sliderContainer = document.querySelector('.slider-container');
+        
+        function showSlide(index) {
+            if (index >= totalSlides) {
+                currentSlide = 0;
+            } else if (index < 0) {
+                currentSlide = totalSlides - 1;
+            } else {
+                currentSlide = index;
+            }
+            
+            const offset = -currentSlide * 100;
+            sliderContainer.style.transform = `translateX(${offset}%)`;
+            
+            // تحديث النقاط النشطة
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === currentSlide);
+            });
+        }
+        
+        // إضافة event listeners للأزرار
+        document.querySelector('.next-btn').addEventListener('click', () => {
+            showSlide(currentSlide + 1);
+        });
+        
+        document.querySelector('.prev-btn').addEventListener('click', () => {
+            showSlide(currentSlide - 1);
+        });
+        
+        // إضافة event listeners للنقاط
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showSlide(index);
+            });
+        });
+        
+        // Auto slide every 5 seconds
+        setInterval(() => {
+            showSlide(currentSlide + 1);
+        }, 5000);
+        
+        // تأثيرات البطاقات
+        const goalCards = document.querySelectorAll('.goal-card, .hobby-card');
+        goalCards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-5px)';
+                card.style.boxShadow = '0 10px 20px rgba(0, 0, 0, 0.1)';
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+                card.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
+            });
+        });
+    </script>
+</body>
+</html>
